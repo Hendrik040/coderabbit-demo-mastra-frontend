@@ -1,0 +1,12 @@
+knowledge_base:
+  linked_repositories:
+    - repository: "Hendrik040/coderabbit-demo-mastra-backend"
+      instructions: >
+        Mastra AI backend that exposes a workflow via POST /api/query.
+        The workflow output schema is defined in src/workflows/queryWorkflow.ts
+        and controls the shape of the API response.
+        The Express server at src/api/server.ts shows exactly which fields are
+        returned in res.json(). Check both files when reviewing frontend code
+        that accesses API response fields (e.g. data.result, data.response).
+        A mismatch between the backend response shape and what the frontend
+        reads will silently produce undefined values at runtime.
